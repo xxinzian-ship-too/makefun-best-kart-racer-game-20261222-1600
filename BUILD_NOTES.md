@@ -14,3 +14,4 @@
   visually checked: grid+countdown, lap 2 boost, final-lap coconut+shield, finish/results.
 - Local check: `MAKEFUN_OUTPUT_DIR=/tmp/out-… node main.ts` OK — `game/`, `screenshots/`, `dossier.json` written.
 - Status: owner confirmed 2026-12-23, submitting in this session.
+- Submission note (2026-12-23): owner confirmed submission; prepared as-is, no code change in this pass.
