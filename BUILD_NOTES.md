@@ -13,4 +13,4 @@
 - 4 real screenshots via `?shot=grid|race|item|finish` in headless Chromium (1280×720 JPEG, each < 256 KiB),
   visually checked: grid+countdown, lap 2 boost, final-lap coconut+shield, finish/results.
 - Local check: `MAKEFUN_OUTPUT_DIR=/tmp/out-… node main.ts` OK — `game/`, `screenshots/`, `dossier.json` written.
-- Status: NOT submitted; awaiting owner confirmation.
+- Status: owner confirmed 2026-12-23, submitting in this session.
